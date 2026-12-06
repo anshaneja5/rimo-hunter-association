@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-05T18:01:35.297Z",
+  "generatedAt": "2026-12-06T00:03:18.551Z",
   "period": "weekly",
   "windowStart": "2026-11-29T15:00:00.000Z",
   "windowEnd": "2026-12-06T14:59:59.999Z",
   "rankings": [
     {
       "login": "rimo-iac-automerge",
-      "xp": 8232,
+      "xp": 8268,
       "tier": "S",
       "rankNumber": 1,
       "breakdown": {
-        "prsMerged": 454,
-        "prsOpened": 474,
+        "prsMerged": 456,
+        "prsOpened": 476,
         "reviews": 0,
         "issuesClosed": 0,
         "issuesOpened": 0,
@@ -26,7 +26,7 @@
         177,
         157,
         40,
-        4
+        8
       ],
       "currentStreak": 0,
       "longestStreak": 0
@@ -65,16 +65,16 @@
     },
     {
       "login": "shinji-ikari-01",
-      "xp": 2860.5,
+      "xp": 2877,
       "tier": "S",
       "rankNumber": 3,
       "breakdown": {
-        "prsMerged": 78,
+        "prsMerged": 79,
         "prsOpened": 84,
         "reviews": 293,
         "issuesClosed": 1,
         "issuesOpened": 1,
-        "commits": 74,
+        "commits": 75,
         "comments": 0
       },
       "badges": [
@@ -89,20 +89,51 @@
         100,
         81,
         0,
-        0
+        2
       ],
-      "currentStreak": 0,
+      "currentStreak": 1,
       "longestStreak": 20
     },
     {
-      "login": "hosshan",
-      "xp": 2575.5,
+      "login": "lot-koichi",
+      "xp": 2724,
       "tier": "S",
       "rankNumber": 4,
       "breakdown": {
+        "prsMerged": 97,
+        "prsOpened": 86,
+        "reviews": 98,
+        "issuesClosed": 33,
+        "issuesOpened": 13,
+        "commits": 202,
+        "comments": 0
+      },
+      "badges": [
+        "code-monk",
+        "reviewer-sensei",
+        "streak-lord"
+      ],
+      "sparkline": [
+        71,
+        126,
+        50,
+        74,
+        106,
+        54,
+        48
+      ],
+      "currentStreak": 15,
+      "longestStreak": 32
+    },
+    {
+      "login": "hosshan",
+      "xp": 2724,
+      "tier": "S",
+      "rankNumber": 5,
+      "breakdown": {
         "prsMerged": 55,
-        "prsOpened": 90,
-        "reviews": 255,
+        "prsOpened": 96,
+        "reviews": 284,
         "issuesClosed": 21,
         "issuesOpened": 35,
         "commits": 82,
@@ -121,54 +152,23 @@
         61,
         83,
         44,
-        42
+        77
       ],
       "currentStreak": 7,
       "longestStreak": 38
     },
     {
-      "login": "lot-koichi",
-      "xp": 2469,
-      "tier": "S",
-      "rankNumber": 5,
-      "breakdown": {
-        "prsMerged": 89,
-        "prsOpened": 75,
-        "reviews": 95,
-        "issuesClosed": 25,
-        "issuesOpened": 10,
-        "commits": 186,
-        "comments": 0
-      },
-      "badges": [
-        "code-monk",
-        "reviewer-sensei",
-        "streak-lord"
-      ],
-      "sparkline": [
-        71,
-        126,
-        50,
-        74,
-        105,
-        54,
-        0
-      ],
-      "currentStreak": 14,
-      "longestStreak": 32
-    },
-    {
       "login": "rimo-asuka-langley",
-      "xp": 2178,
+      "xp": 2212.5,
       "tier": "S",
       "rankNumber": 6,
       "breakdown": {
-        "prsMerged": 108,
-        "prsOpened": 132,
+        "prsMerged": 109,
+        "prsOpened": 138,
         "reviews": 0,
         "issuesClosed": 0,
         "issuesOpened": 0,
-        "commits": 108,
+        "commits": 109,
         "comments": 0
       },
       "badges": [
@@ -182,7 +182,7 @@
         66,
         64,
         39,
-        9
+        17
       ],
       "currentStreak": 7,
       "longestStreak": 19
@@ -374,13 +374,13 @@
     },
     {
       "login": "datadog-official",
-      "xp": 1053,
+      "xp": 1084.5,
       "tier": "A",
       "rankNumber": 13,
       "breakdown": {
         "prsMerged": 0,
         "prsOpened": 0,
-        "reviews": 234,
+        "reviews": 241,
         "issuesClosed": 0,
         "issuesOpened": 0,
         "commits": 0,
@@ -396,7 +396,7 @@
         47,
         28,
         17,
-        3
+        10
       ],
       "currentStreak": 0,
       "longestStreak": 0
@@ -496,7 +496,7 @@
     },
     {
       "login": "rimo-iac-automerge[bot]",
-      "xp": 712.5,
+      "xp": 715.5,
       "tier": "A",
       "rankNumber": 17,
       "breakdown": {
@@ -505,7 +505,7 @@
         "reviews": 0,
         "issuesClosed": 0,
         "issuesOpened": 0,
-        "commits": 475,
+        "commits": 477,
         "comments": 0
       },
       "badges": [
@@ -519,7 +519,7 @@
         89,
         78,
         20,
-        2
+        4
       ],
       "currentStreak": 70,
       "longestStreak": 70
