@@ -1,14 +1,48 @@
 {
-  "generatedAt": "2026-12-08T12:01:54.000Z",
+  "generatedAt": "2026-12-08T18:02:01.987Z",
   "period": "all",
   "windowStart": null,
-  "windowEnd": "2026-12-08T12:01:54.000Z",
+  "windowEnd": "2026-12-08T18:02:01.987Z",
   "rankings": [
+    {
+      "login": "rimo-iac-automerge",
+      "xp": 66642,
+      "tier": "S",
+      "rankNumber": 1,
+      "breakdown": {
+        "prsMerged": 3681,
+        "prsOpened": 3809,
+        "reviews": 0,
+        "issuesClosed": 0,
+        "issuesOpened": 0,
+        "commits": 0,
+        "comments": 0
+      },
+      "badges": [],
+      "sparkline": [
+        124,
+        195,
+        133,
+        82,
+        40,
+        221,
+        177,
+        151,
+        178,
+        157,
+        34,
+        20,
+        146,
+        252
+      ],
+      "currentStreak": 0,
+      "longestStreak": 0
+    },
     {
       "login": "koolii",
       "xp": 66076.5,
       "tier": "S",
-      "rankNumber": 1,
+      "rankNumber": 2,
       "breakdown": {
         "prsMerged": 1673,
         "prsOpened": 1908,
@@ -25,70 +59,36 @@
         "streak-lord"
       ],
       "sparkline": [
-        372,
-        310,
-        361,
-        217,
-        153,
-        203,
-        75,
-        173,
-        297,
-        47,
-        61,
-        1,
-        88,
+        317,
+        298,
+        398,
+        219,
+        113,
+        207,
+        71,
+        265,
+        211,
+        43,
+        59,
+        3,
+        86,
         74
       ],
       "currentStreak": 2,
       "longestStreak": 27
     },
     {
-      "login": "rimo-iac-automerge",
-      "xp": 66072,
-      "tier": "S",
-      "rankNumber": 2,
-      "breakdown": {
-        "prsMerged": 3649,
-        "prsOpened": 3779,
-        "reviews": 0,
-        "issuesClosed": 0,
-        "issuesOpened": 0,
-        "commits": 0,
-        "comments": 0
-      },
-      "badges": [],
-      "sparkline": [
-        111,
-        185,
-        141,
-        88,
-        36,
-        213,
-        171,
-        162,
-        177,
-        151,
-        58,
-        20,
-        110,
-        230
-      ],
-      "currentStreak": 0,
-      "longestStreak": 0
-    },
-    {
       "login": "hosshan",
-      "xp": 59673,
+      "xp": 59916,
       "tier": "S",
       "rankNumber": 3,
       "breakdown": {
-        "prsMerged": 1428,
-        "prsOpened": 1690,
-        "reviews": 3330,
-        "issuesClosed": 1357,
+        "prsMerged": 1438,
+        "prsOpened": 1691,
+        "reviews": 3346,
+        "issuesClosed": 1358,
         "issuesOpened": 1715,
-        "commits": 3632,
+        "commits": 3639,
         "comments": 0
       },
       "badges": [
@@ -98,22 +98,22 @@
         "streak-lord"
       ],
       "sparkline": [
-        66,
-        69,
-        91,
-        80,
-        8,
-        47,
-        104,
-        142,
-        61,
-        74,
+        57,
+        58,
+        134,
+        39,
+        5,
+        63,
+        94,
+        152,
         67,
-        107,
-        95,
-        143
+        79,
+        84,
+        97,
+        112,
+        134
       ],
-      "currentStreak": 9,
+      "currentStreak": 10,
       "longestStreak": 38
     },
     {
@@ -137,15 +137,15 @@
       ],
       "sparkline": [
         52,
-        36,
-        210,
+        78,
+        168,
         77,
         98,
         71,
         126,
         55,
-        69,
-        123,
+        74,
+        118,
         50,
         90,
         53,
@@ -156,16 +156,16 @@
     },
     {
       "login": "yyamada12",
-      "xp": 50673,
+      "xp": 50847,
       "tier": "S",
       "rankNumber": 5,
       "breakdown": {
-        "prsMerged": 1447,
-        "prsOpened": 1658,
-        "reviews": 4078,
+        "prsMerged": 1453,
+        "prsOpened": 1665,
+        "reviews": 4090,
         "issuesClosed": 100,
         "issuesOpened": 317,
-        "commits": 2945,
+        "commits": 2951,
         "comments": 0
       },
       "badges": [
@@ -175,20 +175,20 @@
         "streak-lord"
       ],
       "sparkline": [
-        46,
-        98,
-        64,
-        8,
+        47,
+        97,
+        65,
+        6,
         7,
-        113,
-        56,
-        30,
-        40,
-        93,
-        28,
+        114,
+        64,
+        21,
+        43,
+        98,
+        20,
         17,
-        81,
-        471
+        115,
+        468
       ],
       "currentStreak": 2,
       "longestStreak": 13
@@ -214,15 +214,15 @@
       ],
       "sparkline": [
         51,
-        96,
-        85,
-        48,
-        9,
-        156,
         99,
-        95,
-        97,
-        84,
+        85,
+        45,
+        9,
+        159,
+        99,
+        92,
+        100,
+        81,
         0,
         2,
         74,
@@ -233,16 +233,16 @@
     },
     {
       "login": "soliste16",
-      "xp": 27321,
+      "xp": 27309,
       "tier": "S",
       "rankNumber": 7,
       "breakdown": {
         "prsMerged": 994,
-        "prsOpened": 1089,
-        "reviews": 579,
+        "prsOpened": 1088,
+        "reviews": 578,
         "issuesClosed": 87,
         "issuesOpened": 88,
-        "commits": 3836,
+        "commits": 3833,
         "comments": 0
       },
       "badges": [
@@ -252,15 +252,15 @@
         "streak-lord"
       ],
       "sparkline": [
-        55,
-        130,
-        109,
-        9,
-        0,
-        75,
-        130,
-        56,
-        142,
+        58,
+        127,
+        111,
+        7,
+        23,
+        52,
+        131,
+        90,
+        107,
         9,
         15,
         0,
@@ -309,16 +309,16 @@
     },
     {
       "login": "rimo-asuka-langley",
-      "xp": 22837.5,
+      "xp": 22921.5,
       "tier": "A",
       "rankNumber": 9,
       "breakdown": {
-        "prsMerged": 1132,
-        "prsOpened": 1362,
+        "prsMerged": 1136,
+        "prsOpened": 1368,
         "reviews": 9,
         "issuesClosed": 0,
         "issuesOpened": 1,
-        "commits": 1153,
+        "commits": 1157,
         "comments": 0
       },
       "badges": [
@@ -327,36 +327,36 @@
         "streak-lord"
       ],
       "sparkline": [
-        69,
-        52,
+        71,
+        40,
         4,
         1,
         1,
-        34,
-        63,
-        62,
-        72,
-        64,
+        52,
+        58,
+        73,
+        61,
+        66,
+        38,
         42,
-        37,
-        60,
-        71
+        73,
+        56
       ],
-      "currentStreak": 9,
+      "currentStreak": 10,
       "longestStreak": 19
     },
     {
       "login": "harshit1818",
-      "xp": 22402.5,
+      "xp": 22458,
       "tier": "A",
       "rankNumber": 10,
       "breakdown": {
         "prsMerged": 437,
-        "prsOpened": 476,
-        "reviews": 1464,
+        "prsOpened": 477,
+        "reviews": 1474,
         "issuesClosed": 308,
-        "issuesOpened": 421,
-        "commits": 3260,
+        "issuesOpened": 425,
+        "commits": 3261,
         "comments": 0
       },
       "badges": [
@@ -366,36 +366,36 @@
         "streak-lord"
       ],
       "sparkline": [
-        40,
-        25,
-        71,
-        8,
+        41,
+        24,
+        76,
+        3,
         0,
         67,
-        64,
-        49,
-        19,
+        73,
+        41,
+        18,
         7,
         10,
-        0,
-        26,
-        6
+        2,
+        24,
+        22
       ],
       "currentStreak": 1,
       "longestStreak": 11
     },
     {
       "login": "spookied",
-      "xp": 20404.5,
+      "xp": 20388,
       "tier": "A",
       "rankNumber": 11,
       "breakdown": {
-        "prsMerged": 468,
+        "prsMerged": 467,
         "prsOpened": 527,
         "reviews": 883,
         "issuesClosed": 251,
         "issuesOpened": 191,
-        "commits": 3774,
+        "commits": 3773,
         "comments": 0
       },
       "badges": [
@@ -406,13 +406,13 @@
       ],
       "sparkline": [
         293,
-        117,
-        42,
-        2,
+        143,
+        18,
+        0,
         0,
         15,
-        20,
-        23,
+        21,
+        22,
         0,
         79,
         0,
@@ -444,8 +444,8 @@
       "sparkline": [
         14,
         60,
-        27,
-        66,
+        39,
+        54,
         51,
         44,
         33,
@@ -454,15 +454,15 @@
         9,
         1,
         0,
-        25,
-        40
+        30,
+        35
       ],
       "currentStreak": 2,
       "longestStreak": 28
     },
     {
       "login": "anshaneja5",
-      "xp": 17637,
+      "xp": 17644.5,
       "tier": "A",
       "rankNumber": 13,
       "breakdown": {
@@ -470,7 +470,7 @@
         "prsOpened": 745,
         "reviews": 715,
         "issuesClosed": 92,
-        "issuesOpened": 126,
+        "issuesOpened": 131,
         "commits": 1657,
         "comments": 0
       },
@@ -487,8 +487,8 @@
         0,
         0,
         29,
-        3,
-        6,
+        9,
+        5,
         12,
         55,
         5,
@@ -501,16 +501,16 @@
     },
     {
       "login": "kohei-narita-26",
-      "xp": 16624.5,
+      "xp": 16975.5,
       "tier": "A",
       "rankNumber": 14,
       "breakdown": {
-        "prsMerged": 650,
-        "prsOpened": 653,
+        "prsMerged": 668,
+        "prsOpened": 671,
         "reviews": 0,
         "issuesClosed": 0,
         "issuesOpened": 0,
-        "commits": 3277,
+        "commits": 3295,
         "comments": 0
       },
       "badges": [
@@ -518,23 +518,23 @@
         "streak-lord"
       ],
       "sparkline": [
-        45,
-        40,
-        73,
+        21,
+        64,
+        49,
+        198,
+        17,
+        69,
         133,
-        65,
-        50,
-        117,
-        65,
+        13,
         156,
         23,
-        40,
-        145,
+        68,
+        117,
         60,
-        29
+        83
       ],
-      "currentStreak": 16,
-      "longestStreak": 16
+      "currentStreak": 17,
+      "longestStreak": 17
     },
     {
       "login": "piyushaneja30",
@@ -557,19 +557,19 @@
         "streak-lord"
       ],
       "sparkline": [
-        11,
-        144,
         13,
-        31,
-        0,
-        0,
-        3,
-        1,
-        0,
-        14,
+        145,
         25,
-        3,
-        19,
+        16,
+        0,
+        0,
+        4,
+        0,
+        0,
+        23,
+        16,
+        13,
+        9,
         31
       ],
       "currentStreak": 1,
@@ -615,7 +615,7 @@
     },
     {
       "login": "Dev-the-coder",
-      "xp": 14635.5,
+      "xp": 14634,
       "tier": "A",
       "rankNumber": 17,
       "breakdown": {
@@ -624,7 +624,7 @@
         "reviews": 1394,
         "issuesClosed": 231,
         "issuesOpened": 88,
-        "commits": 1530,
+        "commits": 1529,
         "comments": 0
       },
       "badges": [
@@ -634,15 +634,15 @@
         "streak-lord"
       ],
       "sparkline": [
-        4,
+        10,
+        26,
         18,
-        24,
-        12,
-        0,
-        0,
-        17,
         4,
-        14,
+        0,
+        0,
+        19,
+        3,
+        13,
         12,
         0,
         0,
@@ -673,17 +673,17 @@
         "streak-lord"
       ],
       "sparkline": [
-        9,
-        47,
-        77,
+        3,
+        74,
+        50,
         0,
+        3,
+        42,
+        119,
+        198,
+        105,
+        85,
         0,
-        34,
-        76,
-        207,
-        127,
-        97,
-        11,
         0,
         64,
         22
@@ -714,12 +714,12 @@
       "sparkline": [
         7,
         7,
-        8,
-        1,
+        9,
         0,
-        16,
-        27,
-        59,
+        0,
+        17,
+        37,
+        48,
         26,
         4,
         0,
@@ -727,7 +727,7 @@
         26,
         0
       ],
-      "currentStreak": 1,
+      "currentStreak": 0,
       "longestStreak": 15
     },
     {
@@ -770,12 +770,12 @@
     },
     {
       "login": "kesharibhai84",
-      "xp": 12271.5,
+      "xp": 12274.5,
       "tier": "A",
       "rankNumber": 21,
       "breakdown": {
         "prsMerged": 289,
-        "prsOpened": 338,
+        "prsOpened": 339,
         "reviews": 1031,
         "issuesClosed": 80,
         "issuesOpened": 71,
@@ -789,10 +789,10 @@
         "streak-lord"
       ],
       "sparkline": [
-        21,
-        60,
-        48,
-        2,
+        29,
+        71,
+        31,
+        0,
         0,
         28,
         31,
@@ -801,8 +801,8 @@
         12,
         0,
         0,
-        25,
-        30
+        31,
+        25
       ],
       "currentStreak": 2,
       "longestStreak": 7
@@ -830,10 +830,10 @@
         0,
         0,
         0,
-        0,
-        25,
         23,
-        23,
+        2,
+        44,
+        2,
         1,
         0,
         0,
@@ -841,7 +841,7 @@
         5,
         0
       ],
-      "currentStreak": 1,
+      "currentStreak": 0,
       "longestStreak": 16
     },
     {
@@ -869,8 +869,8 @@
         0,
         0,
         0,
-        69,
-        9,
+        72,
+        6,
         33,
         29,
         4,
@@ -884,7 +884,7 @@
     },
     {
       "login": "t-sano-kf",
-      "xp": 10980,
+      "xp": 10981.5,
       "tier": "A",
       "rankNumber": 24,
       "breakdown": {
@@ -892,7 +892,7 @@
         "prsOpened": 259,
         "reviews": 741,
         "issuesClosed": 52,
-        "issuesOpened": 21,
+        "issuesOpened": 22,
         "commits": 1878,
         "comments": 0
       },
@@ -902,20 +902,20 @@
         "streak-lord"
       ],
       "sparkline": [
-        0,
-        4,
-        4,
-        0,
-        0,
         1,
+        3,
+        4,
+        0,
+        0,
         6,
+        1,
         2,
         1,
         4,
         0,
         16,
-        21,
-        29
+        28,
+        23
       ],
       "currentStreak": 3,
       "longestStreak": 24
@@ -938,8 +938,8 @@
         "code-monk"
       ],
       "sparkline": [
-        60,
-        28,
+        77,
+        11,
         23,
         2,
         0,
@@ -953,7 +953,7 @@
         10,
         1
       ],
-      "currentStreak": 1,
+      "currentStreak": 0,
       "longestStreak": 6
     },
     {
@@ -979,10 +979,10 @@
         33,
         7,
         0,
-        8,
-        35,
-        10,
-        46,
+        17,
+        26,
+        16,
+        40,
         6,
         13,
         0,
@@ -994,14 +994,52 @@
       "longestStreak": 6
     },
     {
-      "login": "Anitesh2004",
-      "xp": 8616,
+      "login": "Atharva-Kanherkar",
+      "xp": 8683.5,
       "tier": "B",
       "rankNumber": 27,
       "breakdown": {
+        "prsMerged": 222,
+        "prsOpened": 271,
+        "reviews": 310,
+        "issuesClosed": 101,
+        "issuesOpened": 114,
+        "commits": 1478,
+        "comments": 0
+      },
+      "badges": [
+        "bug-slayer",
+        "code-monk",
+        "reviewer-sensei"
+      ],
+      "sparkline": [
+        41,
+        76,
+        15,
+        0,
+        0,
+        33,
+        59,
+        5,
+        30,
+        85,
+        0,
+        0,
+        11,
+        33
+      ],
+      "currentStreak": 2,
+      "longestStreak": 6
+    },
+    {
+      "login": "Anitesh2004",
+      "xp": 8620.5,
+      "tier": "B",
+      "rankNumber": 28,
+      "breakdown": {
         "prsMerged": 223,
         "prsOpened": 281,
-        "reviews": 642,
+        "reviews": 643,
         "issuesClosed": 48,
         "issuesOpened": 43,
         "commits": 743,
@@ -1014,60 +1052,22 @@
       ],
       "sparkline": [
         2,
-        44,
-        28,
+        46,
+        26,
         0,
-        0,
-        75,
+        14,
+        61,
         54,
-        50,
         56,
+        50,
         15,
         16,
         44,
         68,
-        41
+        42
       ],
       "currentStreak": 9,
       "longestStreak": 9
-    },
-    {
-      "login": "Atharva-Kanherkar",
-      "xp": 8608.5,
-      "tier": "B",
-      "rankNumber": 28,
-      "breakdown": {
-        "prsMerged": 219,
-        "prsOpened": 271,
-        "reviews": 310,
-        "issuesClosed": 101,
-        "issuesOpened": 114,
-        "commits": 1458,
-        "comments": 0
-      },
-      "badges": [
-        "bug-slayer",
-        "code-monk",
-        "reviewer-sensei"
-      ],
-      "sparkline": [
-        46,
-        76,
-        15,
-        0,
-        0,
-        29,
-        63,
-        5,
-        22,
-        85,
-        0,
-        0,
-        9,
-        20
-      ],
-      "currentStreak": 2,
-      "longestStreak": 6
     },
     {
       "login": "ishitasancheti29",
@@ -1090,9 +1090,9 @@
         "streak-lord"
       ],
       "sparkline": [
-        6,
-        0,
-        3,
+        4,
+        1,
+        2,
         0,
         0,
         4,
@@ -1105,7 +1105,7 @@
         40,
         1
       ],
-      "currentStreak": 1,
+      "currentStreak": 0,
       "longestStreak": 8
     },
     {
@@ -1137,12 +1137,12 @@
         0,
         0,
         0,
-        0,
-        30,
+        1,
+        29,
         8,
         0,
-        5,
-        19
+        10,
+        14
       ],
       "currentStreak": 2,
       "longestStreak": 7
@@ -1174,8 +1174,8 @@
         4,
         0,
         13,
-        17,
-        4,
+        21,
+        0,
         0,
         0,
         0,
@@ -1188,13 +1188,13 @@
     },
     {
       "login": "grvup",
-      "xp": 6442.5,
+      "xp": 6451.5,
       "tier": "B",
       "rankNumber": 32,
       "breakdown": {
         "prsMerged": 118,
         "prsOpened": 136,
-        "reviews": 396,
+        "reviews": 398,
         "issuesClosed": 148,
         "issuesOpened": 21,
         "commits": 894,
@@ -1206,8 +1206,8 @@
         "reviewer-sensei"
       ],
       "sparkline": [
-        2,
-        13,
+        9,
+        6,
         18,
         0,
         0,
@@ -1219,7 +1219,7 @@
         0,
         0,
         2,
-        8
+        10
       ],
       "currentStreak": 2,
       "longestStreak": 6
@@ -1243,36 +1243,36 @@
         "streak-lord"
       ],
       "sparkline": [
-        26,
-        5,
-        67,
         20,
+        44,
+        45,
+        3,
         0,
         0,
         47,
         0,
         3,
-        0,
-        6,
         4,
-        0,
-        14
+        2,
+        4,
+        3,
+        11
       ],
       "currentStreak": 1,
       "longestStreak": 17
     },
     {
       "login": "KentoMoriwaki",
-      "xp": 6076.5,
+      "xp": 6094.5,
       "tier": "B",
       "rankNumber": 34,
       "breakdown": {
-        "prsMerged": 172,
+        "prsMerged": 173,
         "prsOpened": 191,
         "reviews": 359,
         "issuesClosed": 9,
         "issuesOpened": 7,
-        "commits": 820,
+        "commits": 822,
         "comments": 0
       },
       "badges": [
@@ -1293,14 +1293,14 @@
         0,
         0,
         0,
-        1
+        4
       ],
-      "currentStreak": 0,
+      "currentStreak": 1,
       "longestStreak": 6
     },
     {
       "login": "rimo-iac-automerge[bot]",
-      "xp": 5505,
+      "xp": 5553,
       "tier": "B",
       "rankNumber": 35,
       "breakdown": {
@@ -1309,7 +1309,7 @@
         "reviews": 0,
         "issuesClosed": 0,
         "issuesOpened": 0,
-        "commits": 3670,
+        "commits": 3702,
         "comments": 0
       },
       "badges": [
@@ -1317,23 +1317,23 @@
         "streak-lord"
       ],
       "sparkline": [
-        55,
-        91,
-        70,
-        44,
-        18,
-        122,
-        83,
-        79,
-        89,
-        75,
-        29,
+        61,
+        97,
+        66,
+        41,
+        20,
+        126,
+        86,
+        73,
+        90,
+        78,
+        17,
         10,
-        53,
-        112
+        71,
+        124
       ],
-      "currentStreak": 72,
-      "longestStreak": 72
+      "currentStreak": 73,
+      "longestStreak": 73
     },
     {
       "login": "blues5th",
@@ -1373,13 +1373,13 @@
     },
     {
       "login": "datadog-official",
-      "xp": 5256,
+      "xp": 5314.5,
       "tier": "B",
       "rankNumber": 37,
       "breakdown": {
         "prsMerged": 0,
         "prsOpened": 0,
-        "reviews": 1168,
+        "reviews": 1181,
         "issuesClosed": 0,
         "issuesOpened": 0,
         "commits": 0,
@@ -1389,20 +1389,20 @@
         "reviewer-sensei"
       ],
       "sparkline": [
-        107,
-        92,
-        65,
-        32,
-        10,
-        49,
-        36,
-        51,
-        55,
-        27,
-        18,
-        14,
-        20,
-        62
+        105,
+        95,
+        60,
+        30,
+        12,
+        47,
+        42,
+        54,
+        44,
+        28,
+        19,
+        13,
+        23,
+        70
       ],
       "currentStreak": 0,
       "longestStreak": 0
@@ -1425,27 +1425,27 @@
         "reviewer-sensei"
       ],
       "sparkline": [
-        2,
-        16,
-        17,
-        12,
-        0,
-        8,
-        0,
-        0,
-        32,
         15,
+        3,
+        29,
+        0,
+        4,
+        4,
+        0,
+        16,
+        27,
+        4,
         0,
         0,
-        0,
-        13
+        4,
+        9
       ],
       "currentStreak": 2,
       "longestStreak": 6
     },
     {
       "login": "26krkz",
-      "xp": 4707,
+      "xp": 4713,
       "tier": "B",
       "rankNumber": 39,
       "breakdown": {
@@ -1453,7 +1453,7 @@
         "prsOpened": 50,
         "reviews": 171,
         "issuesClosed": 370,
-        "issuesOpened": 45,
+        "issuesOpened": 49,
         "commits": 260,
         "comments": 0
       },
@@ -1462,22 +1462,22 @@
         "streak-lord"
       ],
       "sparkline": [
-        351,
-        8,
-        0,
-        19,
         3,
+        5,
         0,
         21,
-        10,
-        9,
+        1,
+        5,
         19,
-        11,
-        3,
         15,
-        0
+        1,
+        20,
+        10,
+        5,
+        13,
+        4
       ],
-      "currentStreak": 10,
+      "currentStreak": 0,
       "longestStreak": 13
     },
     {
@@ -1576,13 +1576,13 @@
       ],
       "sparkline": [
         0,
-        14,
-        4,
-        24,
-        3,
-        32,
-        9,
+        18,
         10,
+        14,
+        23,
+        16,
+        6,
+        9,
         2,
         0,
         0,
@@ -1595,7 +1595,7 @@
     },
     {
       "login": "ChahitKolte2112",
-      "xp": 4356,
+      "xp": 4351.5,
       "tier": "B",
       "rankNumber": 43,
       "breakdown": {
@@ -1604,7 +1604,7 @@
         "reviews": 228,
         "issuesClosed": 20,
         "issuesOpened": 58,
-        "commits": 666,
+        "commits": 663,
         "comments": 0
       },
       "badges": [
@@ -1729,14 +1729,14 @@
         0,
         5,
         22,
-        3,
-        6,
+        7,
+        2,
         9,
         0,
         0,
         10,
-        5,
-        15,
+        7,
+        13,
         0,
         3,
         18
@@ -1762,7 +1762,7 @@
         "code-monk"
       ],
       "sparkline": [
-        28,
+        4,
         3,
         0,
         0,
@@ -1782,13 +1782,13 @@
     },
     {
       "login": "Abhinav232004",
-      "xp": 3208.5,
+      "xp": 3222,
       "tier": "B",
       "rankNumber": 48,
       "breakdown": {
         "prsMerged": 83,
         "prsOpened": 119,
-        "reviews": 213,
+        "reviews": 216,
         "issuesClosed": 18,
         "issuesOpened": 19,
         "commits": 323,
@@ -1799,9 +1799,9 @@
         "reviewer-sensei"
       ],
       "sparkline": [
-        31,
+        33,
         16,
-        26,
+        24,
         0,
         0,
         23,
@@ -1812,7 +1812,7 @@
         0,
         0,
         6,
-        1
+        4
       ],
       "currentStreak": 0,
       "longestStreak": 5
@@ -1881,8 +1881,8 @@
         41,
         40,
         23,
-        20,
-        5,
+        21,
+        4,
         1,
         81,
         17
@@ -1965,12 +1965,12 @@
     },
     {
       "login": "user-ank",
-      "xp": 2302.5,
+      "xp": 2296.5,
       "tier": "B",
       "rankNumber": 53,
       "breakdown": {
         "prsMerged": 55,
-        "prsOpened": 60,
+        "prsOpened": 58,
         "reviews": 195,
         "issuesClosed": 13,
         "issuesOpened": 17,
@@ -1981,15 +1981,15 @@
         "reviewer-sensei"
       ],
       "sparkline": [
-        0,
-        9,
+        2,
+        7,
         0,
         0,
         0,
         2,
         1,
-        0,
-        5,
+        1,
+        4,
         0,
         0,
         0,
@@ -2021,19 +2021,19 @@
         1,
         4,
         1,
-        0,
         8,
         0,
         0,
         0,
-        2,
-        0,
-        0,
         0,
         2,
-        2
+        0,
+        0,
+        0,
+        3,
+        1
       ],
-      "currentStreak": 1,
+      "currentStreak": 0,
       "longestStreak": 9
     },
     {
@@ -2058,8 +2058,8 @@
       ],
       "sparkline": [
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
@@ -2068,8 +2068,8 @@
         5,
         1,
         0,
-        0,
-        17,
+        13,
+        4,
         25
       ],
       "currentStreak": 2,
@@ -2131,9 +2131,9 @@
       ],
       "sparkline": [
         3,
+        3,
+        30,
         0,
-        23,
-        10,
         0,
         1,
         0,
@@ -2149,10 +2149,46 @@
       "longestStreak": 6
     },
     {
+      "login": "rimo-mari-makinami",
+      "xp": 1929,
+      "tier": "B",
+      "rankNumber": 58,
+      "breakdown": {
+        "prsMerged": 76,
+        "prsOpened": 86,
+        "reviews": 76,
+        "issuesClosed": 0,
+        "issuesOpened": 27,
+        "commits": 99,
+        "comments": 0
+      },
+      "badges": [
+        "reviewer-sensei"
+      ],
+      "sparkline": [
+        7,
+        4,
+        6,
+        0,
+        0,
+        6,
+        3,
+        6,
+        2,
+        21,
+        1,
+        6,
+        6,
+        19
+      ],
+      "currentStreak": 4,
+      "longestStreak": 5
+    },
+    {
       "login": "ry-itto",
       "xp": 1890,
       "tier": "B",
-      "rankNumber": 58,
+      "rankNumber": 59,
       "breakdown": {
         "prsMerged": 47,
         "prsOpened": 52,
@@ -2166,8 +2202,8 @@
         "reviewer-sensei"
       ],
       "sparkline": [
-        6,
-        1,
+        2,
+        0,
         0,
         0,
         0,
@@ -2182,42 +2218,6 @@
         0
       ],
       "currentStreak": 0,
-      "longestStreak": 5
-    },
-    {
-      "login": "rimo-mari-makinami",
-      "xp": 1887,
-      "tier": "B",
-      "rankNumber": 59,
-      "breakdown": {
-        "prsMerged": 75,
-        "prsOpened": 83,
-        "reviews": 73,
-        "issuesClosed": 0,
-        "issuesOpened": 27,
-        "commits": 96,
-        "comments": 0
-      },
-      "badges": [
-        "reviewer-sensei"
-      ],
-      "sparkline": [
-        8,
-        3,
-        7,
-        0,
-        0,
-        6,
-        1,
-        7,
-        2,
-        21,
-        1,
-        4,
-        9,
-        9
-      ],
-      "currentStreak": 3,
       "longestStreak": 5
     },
     {
@@ -2270,15 +2270,15 @@
       },
       "badges": [],
       "sparkline": [
-        1,
         3,
-        2,
-        0,
-        0,
-        10,
-        14,
         0,
         2,
+        0,
+        0,
+        15,
+        9,
+        1,
+        1,
         0,
         0,
         0,
@@ -2289,10 +2289,47 @@
       "longestStreak": 5
     },
     {
+      "login": "that-avg-dev",
+      "xp": 1444.5,
+      "tier": "C",
+      "rankNumber": 62,
+      "breakdown": {
+        "prsMerged": 29,
+        "prsOpened": 44,
+        "reviews": 123,
+        "issuesClosed": 21,
+        "issuesOpened": 25,
+        "commits": 86,
+        "comments": 0
+      },
+      "badges": [
+        "reviewer-sensei",
+        "streak-lord"
+      ],
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        13,
+        3,
+        18
+      ],
+      "currentStreak": 2,
+      "longestStreak": 10
+    },
+    {
       "login": "takeuchi-haruka",
       "xp": 1366.5,
       "tier": "C",
-      "rankNumber": 62,
+      "rankNumber": 63,
       "breakdown": {
         "prsMerged": 55,
         "prsOpened": 73,
@@ -2306,14 +2343,14 @@
         "code-monk"
       ],
       "sparkline": [
-        0,
-        11,
-        2,
-        0,
-        0,
-        0,
-        8,
+        9,
         4,
+        0,
+        0,
+        0,
+        4,
+        8,
+        0,
         0,
         0,
         0,
@@ -2325,53 +2362,16 @@
       "longestStreak": 5
     },
     {
-      "login": "that-avg-dev",
-      "xp": 1333.5,
-      "tier": "C",
-      "rankNumber": 63,
-      "breakdown": {
-        "prsMerged": 25,
-        "prsOpened": 44,
-        "reviews": 117,
-        "issuesClosed": 19,
-        "issuesOpened": 25,
-        "commits": 80,
-        "comments": 0
-      },
-      "badges": [
-        "reviewer-sensei",
-        "streak-lord"
-      ],
-      "sparkline": [
-        3,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        11,
-        3,
-        2
-      ],
-      "currentStreak": 0,
-      "longestStreak": 10
-    },
-    {
       "login": "mahohori",
-      "xp": 1206,
+      "xp": 1215,
       "tier": "C",
       "rankNumber": 64,
       "breakdown": {
         "prsMerged": 56,
-        "prsOpened": 67,
+        "prsOpened": 68,
         "reviews": 12,
         "issuesClosed": 0,
-        "issuesOpened": 7,
+        "issuesOpened": 11,
         "commits": 67,
         "comments": 0
       },
@@ -2390,9 +2390,9 @@
         0,
         0,
         9,
-        6
+        11
       ],
-      "currentStreak": 1,
+      "currentStreak": 0,
       "longestStreak": 6
     },
     {
@@ -2414,9 +2414,9 @@
         "streak-lord"
       ],
       "sparkline": [
-        26,
+        25,
         12,
-        16,
+        13,
         0,
         0,
         13,
@@ -2426,8 +2426,8 @@
         9,
         0,
         0,
-        2,
-        20
+        3,
+        19
       ],
       "currentStreak": 2,
       "longestStreak": 14
@@ -2460,8 +2460,8 @@
         0,
         0,
         0,
-        1,
-        1
+        2,
+        0
       ],
       "currentStreak": 0,
       "longestStreak": 5
@@ -2910,10 +2910,10 @@
       },
       "badges": [],
       "sparkline": [
-        2,
-        9,
-        12,
-        12,
+        8,
+        3,
+        21,
+        3,
         0,
         18,
         15,
@@ -3090,7 +3090,6 @@
         0,
         0,
         0,
-        0,
         3,
         0,
         0,
@@ -3098,11 +3097,12 @@
         0,
         3,
         3,
-        3,
-        9,
+        0,
+        12,
+        0,
         0
       ],
-      "currentStreak": 3,
+      "currentStreak": 0,
       "longestStreak": 3
     },
     {
@@ -3178,10 +3178,44 @@
       "longestStreak": 4
     },
     {
-      "login": "rei-ayanami-00-ai",
+      "login": "0xkaz",
       "xp": 241.5,
       "tier": "C",
       "rankNumber": 87,
+      "breakdown": {
+        "prsMerged": 4,
+        "prsOpened": 34,
+        "reviews": 9,
+        "issuesClosed": 1,
+        "issuesOpened": 2,
+        "commits": 19,
+        "comments": 0
+      },
+      "badges": [],
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        21,
+        48
+      ],
+      "currentStreak": 2,
+      "longestStreak": 2
+    },
+    {
+      "login": "rei-ayanami-00-ai",
+      "xp": 241.5,
+      "tier": "C",
+      "rankNumber": 88,
       "breakdown": {
         "prsMerged": 13,
         "prsOpened": 14,
@@ -3215,7 +3249,7 @@
       "login": "bells17",
       "xp": 237,
       "tier": "C",
-      "rankNumber": 88,
+      "rankNumber": 89,
       "breakdown": {
         "prsMerged": 9,
         "prsOpened": 20,
@@ -3251,7 +3285,7 @@
       "login": "suman2-3",
       "xp": 228,
       "tier": "C",
-      "rankNumber": 89,
+      "rankNumber": 90,
       "breakdown": {
         "prsMerged": 8,
         "prsOpened": 10,
@@ -3287,7 +3321,7 @@
       "login": "ktamai-ui",
       "xp": 213,
       "tier": "C",
-      "rankNumber": 90,
+      "rankNumber": 91,
       "breakdown": {
         "prsMerged": 9,
         "prsOpened": 12,
@@ -3323,7 +3357,7 @@
       "login": "meguru-1025",
       "xp": 195,
       "tier": "C",
-      "rankNumber": 91,
+      "rankNumber": 92,
       "breakdown": {
         "prsMerged": 9,
         "prsOpened": 10,
@@ -3354,40 +3388,6 @@
       ],
       "currentStreak": 0,
       "longestStreak": 1
-    },
-    {
-      "login": "0xkaz",
-      "xp": 187.5,
-      "tier": "C",
-      "rankNumber": 92,
-      "breakdown": {
-        "prsMerged": 4,
-        "prsOpened": 16,
-        "reviews": 9,
-        "issuesClosed": 1,
-        "issuesOpened": 2,
-        "commits": 19,
-        "comments": 0
-      },
-      "badges": [],
-      "sparkline": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        20,
-        31
-      ],
-      "currentStreak": 2,
-      "longestStreak": 2
     },
     {
       "login": "awakot",
@@ -3463,7 +3463,7 @@
     },
     {
       "login": "kavyaNIS",
-      "xp": 174,
+      "xp": 175.5,
       "tier": "C",
       "rankNumber": 95,
       "breakdown": {
@@ -3471,7 +3471,7 @@
         "prsOpened": 0,
         "reviews": 0,
         "issuesClosed": 0,
-        "issuesOpened": 116,
+        "issuesOpened": 117,
         "commits": 0,
         "comments": 0
       },
@@ -3482,15 +3482,15 @@
         0,
         0,
         0,
-        1,
-        4,
+        3,
+        2,
         3,
         0,
         1,
         0,
         0,
         4,
-        1
+        2
       ],
       "currentStreak": 0,
       "longestStreak": 0
@@ -4834,8 +4834,8 @@
         0,
         0,
         0,
-        1,
         2,
+        1,
         0,
         0,
         1,
