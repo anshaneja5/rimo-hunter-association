@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-18T12:02:08.341Z",
+  "generatedAt": "2026-12-18T18:01:40.577Z",
   "isoWeek": 51,
   "weekStart": "2026-12-13T15:00:00.000Z",
   "squads": [
     {
       "index": 0,
       "name": "Eternal Dark Guild",
-      "totalXp": 10021.5,
+      "totalXp": 10237.5,
       "rank": 1,
       "members": [
         {
           "login": "rimo-iac-automerge",
-          "weeklyXp": 9342
+          "weeklyXp": 9558
         },
         {
           "login": "that-avg-dev",
@@ -34,12 +34,12 @@
     {
       "index": 1,
       "name": "Red Gate Runners",
-      "totalXp": 4525.5,
+      "totalXp": 4539,
       "rank": 2,
       "members": [
         {
           "login": "yyamada12",
-          "weeklyXp": 3990
+          "weeklyXp": 4003.5
         },
         {
           "login": "spesnova",
@@ -62,12 +62,12 @@
     {
       "index": 2,
       "name": "Crimson Emperor Order",
-      "totalXp": 3564,
+      "totalXp": 3666,
       "rank": 3,
       "members": [
         {
           "login": "hosshan",
-          "weeklyXp": 2961
+          "weeklyXp": 3019.5
         },
         {
           "login": "t-sano-kf",
@@ -75,7 +75,7 @@
         },
         {
           "login": "ishitasancheti29",
-          "weeklyXp": 460.5
+          "weeklyXp": 504
         },
         {
           "login": "HaruhiSaito",
@@ -146,16 +146,16 @@
     {
       "index": 7,
       "name": "Steel Lotus Order",
-      "totalXp": 2916,
+      "totalXp": 3066,
       "rank": 6,
       "members": [
         {
           "login": "rimo-asuka-langley",
-          "weeklyXp": 2047.5
+          "weeklyXp": 2178
         },
         {
           "login": "toji-suzuhara-03",
-          "weeklyXp": 568.5
+          "weeklyXp": 588
         },
         {
           "login": "anujpatel03",
@@ -228,70 +228,14 @@
       ]
     },
     {
-      "index": 3,
-      "name": "Void Walker Corps",
-      "totalXp": 2415,
+      "index": 8,
+      "name": "Dragon Scale Guild",
+      "totalXp": 2479.5,
       "rank": 9,
       "members": [
         {
-          "login": "soliste16",
-          "weeklyXp": 1641
-        },
-        {
-          "login": "Atharva-Kanherkar",
-          "weeklyXp": 316.5
-        },
-        {
-          "login": "rimo-kaworu-nagisa",
-          "weeklyXp": 454.5
-        },
-        {
-          "login": "nyamamiya-coder",
-          "weeklyXp": 3
-        },
-        {
-          "login": "kiwasaki-ctrl",
-          "weeklyXp": 0
-        }
-      ]
-    },
-    {
-      "index": 6,
-      "name": "Obsidian Fang Clan",
-      "totalXp": 2383.5,
-      "rank": 10,
-      "members": [
-        {
-          "login": "lot-koichi",
-          "weeklyXp": 1329
-        },
-        {
-          "login": "shivamshaw23",
-          "weeklyXp": 354
-        },
-        {
-          "login": "kamalgurjar7",
-          "weeklyXp": 618
-        },
-        {
-          "login": "ChahitKolte2112",
-          "weeklyXp": 82.5
-        },
-        {
-          "login": "tomo-wb",
-          "weeklyXp": 0
-        }
-      ]
-    },
-    {
-      "index": 8,
-      "name": "Dragon Scale Guild",
-      "totalXp": 2317.5,
-      "rank": 11,
-      "members": [
-        {
           "login": "kt3k",
-          "weeklyXp": 1416
+          "weeklyXp": 1578
         },
         {
           "login": "kesharibhai84",
@@ -312,14 +256,70 @@
       ]
     },
     {
+      "index": 3,
+      "name": "Void Walker Corps",
+      "totalXp": 2442,
+      "rank": 10,
+      "members": [
+        {
+          "login": "soliste16",
+          "weeklyXp": 1641
+        },
+        {
+          "login": "Atharva-Kanherkar",
+          "weeklyXp": 316.5
+        },
+        {
+          "login": "rimo-kaworu-nagisa",
+          "weeklyXp": 481.5
+        },
+        {
+          "login": "nyamamiya-coder",
+          "weeklyXp": 3
+        },
+        {
+          "login": "kiwasaki-ctrl",
+          "weeklyXp": 0
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Obsidian Fang Clan",
+      "totalXp": 2386.5,
+      "rank": 11,
+      "members": [
+        {
+          "login": "lot-koichi",
+          "weeklyXp": 1329
+        },
+        {
+          "login": "shivamshaw23",
+          "weeklyXp": 354
+        },
+        {
+          "login": "kamalgurjar7",
+          "weeklyXp": 621
+        },
+        {
+          "login": "ChahitKolte2112",
+          "weeklyXp": 82.5
+        },
+        {
+          "login": "tomo-wb",
+          "weeklyXp": 0
+        }
+      ]
+    },
+    {
       "index": 10,
       "name": "Shadow Monarchs",
-      "totalXp": 1888.5,
+      "totalXp": 1917,
       "rank": 12,
       "members": [
         {
           "login": "datadog-official",
-          "weeklyXp": 1098
+          "weeklyXp": 1107
         },
         {
           "login": "prernadabi23",
@@ -332,18 +332,22 @@
         {
           "login": "ry-itto",
           "weeklyXp": 135
+        },
+        {
+          "login": "SoichiroTanakaRimo",
+          "weeklyXp": 19.5
         }
       ]
     },
     {
       "index": 16,
       "name": "Storm Breakers",
-      "totalXp": 1686,
+      "totalXp": 1728,
       "rank": 13,
       "members": [
         {
           "login": "naoyuki313",
-          "weeklyXp": 510
+          "weeklyXp": 552
         },
         {
           "login": "Anitesh2004",
@@ -362,16 +366,16 @@
     {
       "index": 13,
       "name": "Silver Arrow Guild",
-      "totalXp": 1660.5,
+      "totalXp": 1699.5,
       "rank": 14,
       "members": [
         {
           "login": "piyushaneja30",
-          "weeklyXp": 328.5
+          "weeklyXp": 330
         },
         {
           "login": "rimo-iac-automerge[bot]",
-          "weeklyXp": 777
+          "weeklyXp": 795
         },
         {
           "login": "harshit-mangtani",
@@ -379,7 +383,7 @@
         },
         {
           "login": "enoki1003",
-          "weeklyXp": 136.5
+          "weeklyXp": 156
         }
       ]
     },
